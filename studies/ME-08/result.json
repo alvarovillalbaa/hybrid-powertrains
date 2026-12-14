@@ -1,0 +1,726 @@
+{
+  "cases": [
+    {
+      "actions": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 2,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        46,
+        45,
+        33,
+        30,
+        20,
+        12,
+        10,
+        5
+      ]
+    },
+    {
+      "actions": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 3,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        46,
+        45,
+        33,
+        30,
+        20,
+        12,
+        10,
+        5
+      ]
+    },
+    {
+      "actions": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 4,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        46,
+        45,
+        33,
+        30,
+        20,
+        12,
+        10,
+        5
+      ]
+    },
+    {
+      "actions": [
+        -1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 2,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        12,
+        33,
+        45,
+        20,
+        5,
+        46,
+        30,
+        10
+      ]
+    },
+    {
+      "actions": [
+        -1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 3,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        12,
+        33,
+        45,
+        20,
+        5,
+        46,
+        30,
+        10
+      ]
+    },
+    {
+      "actions": [
+        -1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 4,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        12,
+        33,
+        45,
+        20,
+        5,
+        46,
+        30,
+        10
+      ]
+    },
+    {
+      "actions": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 2,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        20,
+        45,
+        33,
+        12,
+        10,
+        30,
+        46
+      ]
+    },
+    {
+      "actions": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 3,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        20,
+        45,
+        33,
+        12,
+        10,
+        30,
+        46
+      ]
+    },
+    {
+      "actions": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 4,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        20,
+        45,
+        33,
+        12,
+        10,
+        30,
+        46
+      ]
+    },
+    {
+      "actions": [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 2,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        10,
+        12,
+        20,
+        30,
+        33,
+        45,
+        46
+      ]
+    },
+    {
+      "actions": [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 3,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        10,
+        12,
+        20,
+        30,
+        33,
+        45,
+        46
+      ]
+    },
+    {
+      "actions": [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "arm": "sequential",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 4,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        10,
+        12,
+        20,
+        30,
+        33,
+        45,
+        46
+      ]
+    },
+    {
+      "actions": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 2,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        46,
+        45,
+        33,
+        30,
+        20,
+        12,
+        10,
+        5
+      ]
+    },
+    {
+      "actions": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 3,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        46,
+        45,
+        33,
+        30,
+        20,
+        12,
+        10,
+        5
+      ]
+    },
+    {
+      "actions": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 4,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        46,
+        45,
+        33,
+        30,
+        20,
+        12,
+        10,
+        5
+      ]
+    },
+    {
+      "actions": [
+        -1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 2,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        12,
+        33,
+        45,
+        20,
+        5,
+        46,
+        30,
+        10
+      ]
+    },
+    {
+      "actions": [
+        -1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 3,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        12,
+        33,
+        45,
+        20,
+        5,
+        46,
+        30,
+        10
+      ]
+    },
+    {
+      "actions": [
+        -1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 4,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        12,
+        33,
+        45,
+        20,
+        5,
+        46,
+        30,
+        10
+      ]
+    },
+    {
+      "actions": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 2,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        20,
+        45,
+        33,
+        12,
+        10,
+        30,
+        46
+      ]
+    },
+    {
+      "actions": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 3,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        20,
+        45,
+        33,
+        12,
+        10,
+        30,
+        46
+      ]
+    },
+    {
+      "actions": [
+        0,
+        0,
+        1,
+        0,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 4,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        20,
+        45,
+        33,
+        12,
+        10,
+        30,
+        46
+      ]
+    },
+    {
+      "actions": [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 2,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        10,
+        12,
+        20,
+        30,
+        33,
+        45,
+        46
+      ]
+    },
+    {
+      "actions": [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 3,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        10,
+        12,
+        20,
+        30,
+        33,
+        45,
+        46
+      ]
+    },
+    {
+      "actions": [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "arm": "joint",
+      "feasible": true,
+      "fuel_kJ": 2734.906043786644,
+      "heat_limit": 4,
+      "losses_kJ": 21.111111111111114,
+      "power_kW": [
+        5,
+        10,
+        12,
+        20,
+        30,
+        33,
+        45,
+        46
+      ]
+    }
+  ],
+  "checks": {
+    "exhaustive_comparisons": 8,
+    "terminal_equality": true,
+    "training": [
+      [
+        30,
+        null
+      ],
+      [
+        40,
+        [
+          2734.906043786644,
+          [
+            -1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            -1
+          ]
+        ]
+      ],
+      [
+        50,
+        [
+          2789.308157430424,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        60,
+        [
+          2860.5103911877072,
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    ]
+  },
+  "code_sha256": "b1b05850196b9533d2f3487e0c465eaefcfe577ecbc556c2ddf1cfc6249dc638",
+  "evidence": "synthetic computational pilot",
+  "id": "ME-08",
+  "inputs_sha256": {},
+  "protocol_sha256": "bba89208529b5740e71af8eca160fbd5443193e1879ec6b84aa77cc0f7e44004",
+  "summary": {
+    "joint_failures": 0,
+    "joint_kW": 40,
+    "joint_mean_pass_fuel_kJ": 2734.90604,
+    "paired": 12,
+    "paired_mean_saving_kJ": 0.0,
+    "sequential_failures": 0,
+    "sequential_kW": 40,
+    "sequential_mean_pass_fuel_kJ": 2734.90604
+  },
+  "version": "1.0"
+}
