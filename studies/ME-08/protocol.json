@@ -1,0 +1,10 @@
+{
+  "id": "ME-08",
+  "version": "1.0",
+  "evidence": "synthetic computational pilot",
+  "question": "Does joint engine rating and battery scheduling reduce charge-sustaining fuel input?",
+  "design": "Select smallest sequentially feasible rating versus minimum nominal cycle fuel with the same dispatch optimizer. Hold out reordered power requests and thermal limits. Use finite-state optimization with exact return to opening battery inventory and a short exhaustive reference.",
+  "primary_metric": "Fuel input in kJ and failure count for equal end state and demanded traction.",
+  "reference": "https://www.nlr.gov/transportation/fastsim",
+  "scope": "Author-specified scenarios and parameters. Deterministic stress tests, no probabilistic or physical inference. Holdouts are design-excluded cases in the same codebase, not blinded external replications."
+}
